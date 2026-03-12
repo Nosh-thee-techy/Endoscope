@@ -1,0 +1,4 @@
+.app-shell-safe-bottom {
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
